@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "FT Search",
     description: "Monitoramento em tempo real da disponibilidade dos laboratórios da FT Unicamp.",
-    url: "https://ftsearch.com.br",
+    url: "https://ftsearcher.vercel.app",
     siteName: "FT Search",
     locale: "pt_BR",
     type: "website",
